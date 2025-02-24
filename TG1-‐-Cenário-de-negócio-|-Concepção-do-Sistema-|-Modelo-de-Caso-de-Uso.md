@@ -75,4 +75,8 @@ Fluxos Alternativos:
 * Se o Cliente solicitar ajustes, o Designer modifica e reenvia o modelo.
 * Se o Fabricante indicar indisponibilidade de tecidos, o Designer escolhe outra opção.
 
+### Resumo do Caso de Uso
+
+O Designer de Moda cria um modelo 3D do zero, personalizando forma, cor, textura e simulando diferentes tecidos. Após ajustes, o modelo é salvo e compartilhado com o Cliente e o Fabricante de Tecidos para revisão. Caso haja feedback, o Designer faz as modificações necessárias. Quando aprovado, o modelo é exportado para produção.
+
 ![imagem_2025-02-24_201212927](https://github.com/user-attachments/assets/af8be73f-ec53-4dc9-adbf-81009b61f38e)
