@@ -22,7 +22,6 @@ A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos 
 
 - Facilitar a visualização e manipulação do modelo em um ambiente virtual.
 
-<br>
 
 ## Wireframe do Cliente (Tela de Visualização de Projetos):
 
