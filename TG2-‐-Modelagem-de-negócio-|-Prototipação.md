@@ -1,1 +1,5 @@
--x-
+# Diagrama de Classe de Dominío
+
+A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos requisitos e funcionalidades do sistema. Inicialmente, foram identificadas as entidades principais do domínio, como Designer, Modelo3D, Tecido e Cliente, sendo suas características e comportamentos definidos de acordo com as necessidades do projeto. Para assegurar a consistência da modelagem, foram aplicados padrões de análise, principalmente nas relações entre as entidades. Os casos de uso desempenharam um papel crucial no direcionamento da modelagem, garantindo que as entidades e suas conexões representassem adequadamente as funcionalidades esperadas. Ao longo do processo, ajustes foram realizados para assegurar a precisão e a completude do modelo, incluindo a introdução de novas entidades quando necessário. Os relacionamentos entre as entidades foram estabelecidos de modo a refletir as interações e dependências do sistema, como a ligação entre Cliente e Modelo3D. Como resultado, obteve-se um modelo de domínio que representa de maneira clara e precisa as entidades, relacionamentos e comportamentos do criador de moda 3D, alinhando-se plenamente aos requisitos e funcionalidades planejados.
+
+![image](https://github.com/user-attachments/assets/00f635fc-70f5-4085-9fa8-f7e7678957c1)
