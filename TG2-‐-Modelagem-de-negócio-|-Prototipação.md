@@ -6,24 +6,37 @@ A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos 
 
 # Prototipação
 
-Wireframe do Designer (Tela de Modelagem):
-    Principais Elementos:
-        - Área de visualização 3D: onde o designer pode visualizar e manipular o modelo 3D.
-        - Ferramentas de modelagem: como ferramentas de desenho, pintura, escultura, etc., para criar e editar o modelo.
-        - Barra de ferramentas: com botões para salvar, exportar, desfazer, entre outros.
-       
-    Objetivos:
-        - Permitir que o designer crie e edite modelos 3D de forma intuitiva e eficiente.
-        - Facilitar a visualização e manipulação do modelo em um ambiente virtual.
+## Wireframe do Designer (Tela de Modelagem):
 
-Wireframe do Cliente (Tela de Visualização de Projetos):
-    Principais Elementos:
-        - Lista de projetos: com miniaturas dos modelos 3D e suas informações básicas.
-        - Detalhes do projeto: ao selecionar um projeto, exibe informações mais detalhadas, como descrição, preço, tamanho, etc.
-   
-    Objetivos:
-        - Permitir que o cliente visualize e gerencie os projetos criados pelo designer.
-        - Facilitar a interação do cliente com os projetos, possibilitando a visualização detalhada e a seleção de modelos.
+### Principais Elementos:
+
+- Área de visualização 3D: onde o designer pode visualizar e manipular o modelo 3D.
+
+- Ferramentas de modelagem: como ferramentas de desenho, pintura, escultura, etc., para criar e editar o modelo.
+
+- Barra de ferramentas: com botões para salvar, exportar, desfazer, entre outros.
+       
+### Objetivos:
+
+- Permitir que o designer crie e edite modelos 3D de forma intuitiva e eficiente.
+
+- Facilitar a visualização e manipulação do modelo em um ambiente virtual.
+
+<br>
+
+## Wireframe do Cliente (Tela de Visualização de Projetos):
+
+### Principais Elementos:
+
+- Lista de projetos: com miniaturas dos modelos 3D e suas informações básicas.
+
+- Detalhes do projeto: ao selecionar um projeto, exibe informações mais detalhadas, como descrição, preço, tamanho, etc.
+
+### Objetivos:
+
+- Permitir que o cliente visualize e gerencie os projetos criados pelo designer.
+
+- Facilitar a interação do cliente com os projetos, possibilitando a visualização detalhada e a seleção de modelos.
 
 ![image](https://github.com/user-attachments/assets/1bacf7c4-9f08-4ddc-9299-58c55a13c7ab)
 
