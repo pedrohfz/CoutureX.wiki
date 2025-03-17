@@ -4,7 +4,7 @@ A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos 
 
 <br>
 
-![image](https://github.com/user-attachments/assets/00f635fc-70f5-4085-9fa8-f7e7678957c1)
+![diagrama](https://github.com/user-attachments/assets/0c91c5ce-9370-4912-a43d-4dd320ecca4e)
 
 <br>
 
