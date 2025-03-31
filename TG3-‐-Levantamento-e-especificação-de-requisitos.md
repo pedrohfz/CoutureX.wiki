@@ -1,10 +1,10 @@
 # Especificação de Requisitos do Sistema
 
-## 1. Introdução:
+## 1. Introdução
 
 Neste documento, são apresentados os requisitos do sistema para o desenvolvimento da aplicação de design de moda em modelos 3D. A aplicação tem como objetivo permitir que os usuários criem e visualizem coleções de moda em modelos 3D, facilitando o processo criativo e promovendo a colaboração remota entre designers e fashionistas.
 
-## 2. Requisitos Funcionais:
+## 2. Requisitos Funcionais
 
 * Modelagem 3D: Permitir aos usuários criar modelos 3D de roupas, incluindo formas, cortes e estilos.
 
@@ -17,7 +17,8 @@ Neste documento, são apresentados os requisitos do sistema para o desenvolvimen
 * Galeria de Usuários: Permitir que os usuários compartilhem suas criações e looks, e visualizem as criações de outros usuários.
 
 * Compatibilidade com Dispositivos: Ser acessível em diferentes dispositivos, como desktops, laptops, tablets e smartphones.
-Exemplos de caso de uso:
+
+## Exemplos de caso de uso
 
 ### Descrição Caso de Uso I: Modelagem 3D
 
