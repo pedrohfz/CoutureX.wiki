@@ -18,9 +18,9 @@ Neste documento, são apresentados os requisitos do sistema para o desenvolvimen
 
 * Compatibilidade com Dispositivos: Ser acessível em diferentes dispositivos, como desktops, laptops, tablets e smartphones.
 
-## Exemplos de caso de uso
+### Exemplos de caso de uso
 
-### Descrição Caso de Uso I: Modelagem 3D
+**Descrição Caso de Uso I: Modelagem 3D**
 
 Ator Primário: Usuário
 
@@ -34,7 +34,7 @@ Fluxo Principal:
 * O usuário personaliza o modelo de acordo com suas preferências.
 * O usuário salva o modelo criado.
 
-### Descrição de Caso de Uso II: Texturização
+**Descrição de Caso de Uso II: Texturização**
 
 Ator Primário: Usuário
 
@@ -50,7 +50,7 @@ Fluxo Principal:
 
 * O usuário aplica a textura ao modelo.
 
-## 3. Requisitos Não Funcionais:
+## 3. Requisitos Não Funcionais
 
 Os requisitos não funcionais descrevem características do sistema que não estão relacionadas diretamente com funcionalidades específicas, mas que são importantes para garantir a qualidade do sistema.
 
@@ -68,7 +68,7 @@ Os requisitos não funcionais descrevem características do sistema que não est
 
 * Segurança: Proteger as informações pessoais dos usuários e garantir a segurança das transações realizadas no site.
 
-## 4. Regras de Negócio:
+## 4. Regras de Negócio
 
 As regras de negócio são diretrizes que orientam o comportamento do sistema em relação às operações de negócio.
 
