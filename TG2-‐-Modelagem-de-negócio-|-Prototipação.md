@@ -14,13 +14,9 @@ A estrutura do domínio foi refinada com as seguintes decisões:
 
 * O Cliente pode visualizar e interagir com os Modelos3D gerados a partir dessas roupas, reforçando o elo entre criação e consumo.
 
-As relações foram estabelecidas com foco em refletir as interações do sistema, como a associação entre Cliente e Projeto, ou entre Designer e Roupa, promovendo um modelo de domínio consistente e representativo das necessidades funcionais..
+As relações foram estabelecidas com foco em refletir as interações do sistema, como a associação entre Cliente e Projeto, ou entre Designer e Roupa, promovendo um modelo de domínio consistente e representativo das necessidades funcionais.
 
-<br>
-
-![diagrama](https://github.com/user-attachments/assets/0c91c5ce-9370-4912-a43d-4dd320ecca4e)
-
-<br>
+![Imagem do WhatsApp de 2025-04-08 à(s) 00 12 07_5f00b1c6](https://github.com/user-attachments/assets/cc7891ff-7ca7-4d3c-a9a4-b37e7d949621)
 
 # Prototipação
 
@@ -65,8 +61,6 @@ Objetivos:
 * Permitir ao cliente visualizar e explorar os projetos com clareza.
 
 * Estimular a interação e o engajamento com os modelos criados pelos designers.
-
-<br>
 
 ![image](https://github.com/user-attachments/assets/1bacf7c4-9f08-4ddc-9299-58c55a13c7ab)
 
