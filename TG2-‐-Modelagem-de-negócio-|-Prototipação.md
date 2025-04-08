@@ -16,7 +16,7 @@ A estrutura do domínio foi refinada com as seguintes decisões:
 
 As relações foram estabelecidas com foco em refletir as interações do sistema, como a associação entre Cliente e Projeto, ou entre Designer e Roupa, promovendo um modelo de domínio consistente e representativo das necessidades funcionais.
 
-![image](https://github.com/user-attachments/assets/25d73c4a-9840-4b4f-b98d-f6715c3058df)
+![image](https://github.com/user-attachments/assets/93d1a696-dd99-4c9d-bfd2-a3707dcff063)
 
 # Prototipação
 
