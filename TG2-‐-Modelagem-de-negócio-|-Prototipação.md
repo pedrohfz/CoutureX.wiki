@@ -1,6 +1,20 @@
 # Modelo de Domínio
 
-A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos requisitos e funcionalidades do sistema. Inicialmente, foram identificadas as entidades principais do domínio, como Designer, Modelo3D, Tecido e Cliente, sendo suas características e comportamentos definidos de acordo com as necessidades do projeto. Para assegurar a consistência da modelagem, foram aplicados padrões de análise, principalmente nas relações entre as entidades. Os casos de uso desempenharam um papel crucial no direcionamento da modelagem, garantindo que as entidades e suas conexões representassem adequadamente as funcionalidades esperadas. Ao longo do processo, ajustes foram realizados para assegurar a precisão e a completude do modelo, incluindo a introdução de novas entidades quando necessário. Os relacionamentos entre as entidades foram estabelecidos de modo a refletir as interações e dependências do sistema, como a ligação entre Cliente e Modelo3D. Como resultado, obteve-se um modelo de domínio que representa de maneira clara e precisa as entidades, relacionamentos e comportamentos do criador de moda 3D, alinhando-se plenamente aos requisitos e funcionalidades planejados.
+A modelagem de domínio do sistema criador de moda 3D foi desenvolvida com base na análise dos requisitos e funcionalidades previstas. Inicialmente, foram identificadas as principais entidades conceituais do domínio, como Designer, Modelo3D, Tecido, Roupa, Cliente e Fábrica, com suas respectivas responsabilidades e relações.
+
+Evitaram-se elementos técnicos que não pertencem a esse nível de abstração, como visibilidade, tipos de atributos e métodos. As setas de navegabilidade também foram removidas, preservando a neutralidade conceitual do modelo. Além disso, nomes em itálico que indicavam classes abstratas foram corrigidos, uma vez que o modelo de negócio exige entidades concretas e bem definidas.
+
+A estrutura do domínio foi refinada com as seguintes decisões:
+
+* A Fábrica não é composta por tecidos, mas sim responsável por produzir Tecido, o qual pode ser utilizado pelos Designers.
+
+* O Designer utiliza o Tecido como material base para criar Roupas, que são representadas como entidades separadas, destacando sua relevância conceitual.
+
+* Material e Roupa foram incluídos como classes conceituais, representando componentes essenciais no processo de criação e personalização dos modelos.
+
+* O Cliente pode visualizar e interagir com os Modelos3D gerados a partir dessas roupas, reforçando o elo entre criação e consumo.
+
+As relações foram estabelecidas com foco em refletir as interações do sistema, como a associação entre Cliente e Projeto, ou entre Designer e Roupa, promovendo um modelo de domínio consistente e representativo das necessidades funcionais..
 
 <br>
 
@@ -10,36 +24,47 @@ A modelagem de domínio para o criador de moda 3D foi desenvolvida com base nos 
 
 # Prototipação
 
-## Wireframe do Designer (Tela de Modelagem)
+Para a prototipação do sistema, foram criados wireframes que ilustram as interfaces principais para os dois tipos de usuários: Designer e Cliente. Os wireframes priorizam a usabilidade e a fluidez da experiência, garantindo que as funcionalidades estejam organizadas de forma lógica e intuitiva.
 
-### Principais Elementos
+## Wireframe do Designer – Tela de Modelagem
 
-- Área de visualização 3D: onde o designer pode visualizar e manipular o modelo 3D.
+Principais Elementos:
 
-- Ferramentas de modelagem: como ferramentas de desenho, pintura, escultura, etc., para criar e editar o modelo.
+* Área de visualização 3D: Permite visualizar e manipular o modelo tridimensional.
 
-- Barra de ferramentas: com botões para salvar, exportar, desfazer, entre outros.
-       
-### Objetivos
+* Ferramentas de modelagem: Incluem funções de escultura, pintura, aplicação de tecidos, etc.
 
-- Permitir que o designer crie e edite modelos 3D de forma intuitiva e eficiente.
+* Barra de ferramentas: Contém opções como salvar, exportar, desfazer/refazer ações, entre outras.
 
-- Facilitar a visualização e manipulação do modelo em um ambiente virtual.
+* Biblioteca de tecidos e materiais: Para seleção e aplicação nos modelos.
 
+* Painel de camadas: Para organizar diferentes partes do modelo.
 
-## Wireframe do Cliente (Tela de Visualização de Projetos)
+Objetivos:
 
-### Principais Elementos
+* Oferecer um ambiente intuitivo para criação de modelos 3D personalizados.
 
-- Lista de projetos: com miniaturas dos modelos 3D e suas informações básicas.
+* Facilitar a manipulação de objetos e a aplicação de materiais de forma dinâmica.
 
-- Detalhes do projeto: ao selecionar um projeto, exibe informações mais detalhadas, como descrição, preço, tamanho, etc.
+## Wireframe do Cliente – Tela de Visualização de Projetos
 
-### Objetivos
+Principais Elementos:
 
-- Permitir que o cliente visualize e gerencie os projetos criados pelo designer.
+* Lista de projetos: Apresenta miniaturas dos modelos disponíveis com informações básicas.
 
-- Facilitar a interação do cliente com os projetos, possibilitando a visualização detalhada e a seleção de modelos.
+* Detalhes do projeto: Mostra descrição, tamanhos disponíveis, variações de cor e preço.
+
+* Filtro de busca: Para pesquisar projetos por nome, tipo ou designer.
+
+* Botão de favoritos ou “curtir”: Para interações rápidas com os modelos desejados.
+
+* Área de comentários ou feedback: Para que o cliente avalie os projetos.
+
+Objetivos:
+
+* Permitir ao cliente visualizar e explorar os projetos com clareza.
+
+* Estimular a interação e o engajamento com os modelos criados pelos designers.
 
 <br>
 
