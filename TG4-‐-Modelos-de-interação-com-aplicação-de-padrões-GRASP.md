@@ -1,5 +1,3 @@
-# Documentação de Padrões GRASP em Diagramas de Sequência
-
 ## Diagrama Inicial
 
 ![image](https://github.com/user-attachments/assets/91935cba-12bb-493d-8897-9b2ca9e29671)
