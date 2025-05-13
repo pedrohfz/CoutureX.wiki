@@ -1,10 +1,14 @@
-# Análise dos Padrões GRASP Aplicados
+# Documentação de Padrões GRASP em Diagramas de Sequência
 
-## 1. Controlador (Controller)
+## Diagrama Inicial
 
-Aplicação: A classe ctl (controlador) foi designada como intermediária entre a interface do usuário (telaAplicação) e a lógica de negócios (Projeto).
+![image](https://github.com/user-attachments/assets/91935cba-12bb-493d-8897-9b2ca9e29671)
 
-Benefícios:
+### 1. Controlador (Controller)
+
+**Aplicação:** A classe ctl (controlador) foi designada como intermediária entre a interface do usuário (telaAplicação) e a lógica de negócios (Projeto).
+
+**Benefícios:**
 
 - Isola a camada de apresentação das regras de negócio
 
@@ -14,11 +18,11 @@ Benefícios:
 
 - Permite reutilização da lógica para diferentes interfaces (web, mobile, desktop)
 
-## 2. Fabricação (Factory)~
+### 2. Fabricação (Factory)
 
-Aplicação: Os métodos criarNovoProjeto() (na classe ctl) e criarProjeto() (na classe Projeto) implementam o padrão Factory.
+**Aplicação:** Os métodos criarNovoProjeto() (na classe ctl) e criarProjeto() (na classe Projeto) implementam o padrão Factory.
 
-Benefícios:
+**Benefícios:**
 
 - Encapsula a complexidade da criação de objetos
 
@@ -26,13 +30,13 @@ Benefícios:
 
 - Localização única para lógica de inicialização
 
-_ Facilita testes unitários com objetos mock
+- Facilita testes unitários com objetos mock
 
-## 3. Criador (Creator)
+### 3. Criador (Creator)
 
-Aplicação: Manifesta-se nos métodos de criação (criarProjeto(), criarModelo3D()).
+**Aplicação**: Manifesta-se nos métodos de criação (criarProjeto(), criarModelo3D()).
 
-Benefícios:
+**Benefícios:**
 
 - Atribuição natural de responsabilidade (quem usa cria)
 
@@ -40,11 +44,11 @@ Benefícios:
 
 - Redução de dependências desnecessárias
 
-## 4. Indireção
+### 4. Indireção
 
-Aplicação: Implementada através da classe controladora ctl que media a comunicação.
+**Aplicação:** Implementada através da classe controladora ctl que media a comunicação.
 
-Benefícios:
+**Benefícios:**
 
 - Protege contra mudanças em classes concretas
 
@@ -52,9 +56,9 @@ Benefícios:
 
 - Facilita a distribuição do sistema em camadas lógicas
 
-## 5. Baixo Acoplamento
+### 5. Baixo Acoplamento
 
-Aplicação: Evidenciado pela estrutura geral onde:
+**Aplicação:** Evidenciado pela estrutura geral onde:
 
 - A interface conhece apenas o controlador
 
@@ -62,7 +66,7 @@ Aplicação: Evidenciado pela estrutura geral onde:
 
 - Os objetos de negócio não conhecem a interface
 
-Benefícios:
+**Benefícios:**
 
 - Modificações locais têm impacto limitado
 
@@ -70,16 +74,8 @@ Benefícios:
 
 - Sistema mais resiliente a mudanças
 
-## Diagrama de Sequência e Fluxo Principal
+## Diagrama Refatorado
 
-O diagrama captura adequadamente o fluxo principal:
+### As aplicações GRASP podem ser melhor ilustradas se observadas ao lado de um diagrama de sequência que não as possui.
 
-- Interação inicial do usuário via realizarLogin()
-
-- Criação do projeto através do controlador
-
-- Geração do modelo 3D
-
-- Apresentação dos resultados (modelo e tecidos)
-
-- Opções de salvamento e retorno
+![image](https://github.com/user-attachments/assets/1d71aa10-022b-43e8-b7a7-035c0c19629a)
