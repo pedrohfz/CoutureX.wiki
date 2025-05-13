@@ -74,6 +74,7 @@
 
 ## Diagrama Refatorado
 
-### As aplicações GRASP podem ser melhor ilustradas se observadas ao lado de um diagrama de sequência que não as possui.
+### As aplicações GRASP podem ser melhor ilustradas se observadas ao lado de um diagrama de sequência que não as possui:
+
 
 ![image](https://github.com/user-attachments/assets/1d71aa10-022b-43e8-b7a7-035c0c19629a)
