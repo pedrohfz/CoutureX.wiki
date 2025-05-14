@@ -54,7 +54,7 @@ Este diagrama de sequência representa o fluxo do caso de uso principal do siste
 
 **Aplicação**: O objeto Projeto cria internamente seus componentes (Modelo3D).
 
-## Motivo: Atribuição lógica de responsabilidade a quem “possui” o objeto.
+**Motivo:** Atribuição lógica de responsabilidade a quem “possui” o objeto.
 
 **Benefícios:**
 
