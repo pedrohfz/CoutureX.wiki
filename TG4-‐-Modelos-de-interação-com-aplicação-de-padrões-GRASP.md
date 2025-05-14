@@ -97,5 +97,3 @@ Este diagrama de sequência representa o fluxo do caso de uso principal do siste
 - Maior facilidade para reutilização de componentes.
 
 - Sistema mais resiliente a mudanças.
-
-## Diagrama Refatorado
