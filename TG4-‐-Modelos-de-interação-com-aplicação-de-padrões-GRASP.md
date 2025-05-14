@@ -1,80 +1,101 @@
-## Diagrama Inicial
+# Diagrama de Sequência - Caso de Uso Principal
+
+## Descrição Geral
+
+Este diagrama de sequência representa o fluxo do caso de uso principal do sistema: Criação e edição de um Projeto 3D, com o usuário interagindo com a interface, a aplicação intermediando e o controlador lidando com as regras de negócio.
+
+### Participantes
+
+- Usuário – Inicia as ações do sistema.
+
+- telaAplicação – Interface gráfica (camada de apresentação).
+
+- ctlProjeto – Controlador que gerencia a lógica do caso de uso.
+
+- Projeto – Entidade de domínio responsável pelos dados e operações do projeto.
 
 ![image](https://github.com/user-attachments/assets/91935cba-12bb-493d-8897-9b2ca9e29671)
 
-### 1. Controlador (Controller)
+## Aplicação dos Padrões GRASP
 
-**Aplicação:** A classe ctl (controlador) foi designada como intermediária entre a interface do usuário (telaAplicação) e a lógica de negócios (Projeto).
+### 1. Controller
+
+**Aplicação:** A classe ctlProjeto foi designada como intermediária entre a interface do usuário e a lógica de negócios.
+
+**Motivo:** Isola a camada de apresentação das regras de negócio.
 
 **Benefícios:**
 
-- Isola a camada de apresentação das regras de negócio
+- Isola a camada de apresentação das regras de negócio.
 
-- Facilita a manutenção e evolução independente das interfaces
+- Facilita a manutenção e evolução independente das interfaces.
 
-- Centraliza o fluxo de controle do caso de uso
+- Centraliza o fluxo de controle do caso de uso.
 
 - Permite reutilização da lógica para diferentes interfaces (web, mobile, desktop)
 
-### 2. Fabricação (Factory)
+### 2. Factory
 
-**Aplicação:** Os métodos criarNovoProjeto() (na classe ctl) e criarProjeto() (na classe Projeto) implementam o padrão Factory.
+**Aplicação:** Os métodos criarNovoProjeto() e criarProjeto() encapsulam a lógica de criação de objetos.
 
-**Benefícios:**
-
-- Encapsula a complexidade da criação de objetos
-
-- Flexibilidade para criar diferentes tipos de projetos no futuro
-
-- Localização única para lógica de inicialização
-
-- Facilita testes unitários com objetos mock
-
-### 3. Criador (Creator)
-
-**Aplicação**: Manifesta-se nos métodos de criação (criarProjeto(), criarModelo3D()).
+**Motivo:** Centraliza e abstrai a complexidade de instanciar objetos.
 
 **Benefícios:**
 
-- Atribuição natural de responsabilidade (quem usa cria)
+- Encapsula a complexidade da criação de objetos.
 
-- Coesão aumentada ao manter a criação próxima do uso
+- Flexibilidade para criar diferentes tipos de projetos no futuro.
 
-- Redução de dependências desnecessárias
+- Localização única para lógica de inicialização.
 
-### 4. Indireção
+- Facilita testes unitários com objetos Mock.
 
-**Aplicação:** Implementada através da classe controladora ctl que media a comunicação.
+### 3. Creator
+
+**Aplicação**: O objeto Projeto cria internamente seus componentes (Modelo3D).
+
+## Motivo: Atribuição lógica de responsabilidade a quem “possui” o objeto.
 
 **Benefícios:**
 
-- Protege contra mudanças em classes concretas
+- Atribuição natural de responsabilidade.
 
-- Permite adicionar comportamentos intermediários (ex: logging, validações)
+- Coesão aumentada ao manter a criação próxima do uso.
 
-- Facilita a distribuição do sistema em camadas lógicas
+- Redução de dependências desnecessárias.
 
-### 5. Baixo Acoplamento
+### 4. Indirection
+
+**Aplicação:** A telaAplicação não acessa diretamente Projeto; tudo passa pelo ctlProjeto.
+
+**Motivo:** Media a comunicação para reduzir dependências diretas.
+
+**Benefícios:**
+
+- Protege contra mudanças em classes concretas.
+
+- Permite adicionar comportamentos intermediários. 
+
+- Facilita a distribuição do sistema em camadas lógicas.
+
+### 5. Low Coupling
 
 **Aplicação:** Evidenciado pela estrutura geral onde:
 
-- A interface conhece apenas o controlador
+- A interface conhece apenas o controlador.
 
-- O controlador conhece os objetos de negócio
+- O controlador conhece os objetos de negócio.
 
-- Os objetos de negócio não conhecem a interface
+- Os objetos de negócio não conhecem a interface.
+
+**Motivo:** Minimiza dependência entre componentes.
 
 **Benefícios:**
 
-- Modificações locais têm impacto limitado
+- Modificações locais têm impacto limitado.
 
-- Maior facilidade para reutilização de componentes
+- Maior facilidade para reutilização de componentes.
 
-- Sistema mais resiliente a mudanças
+- Sistema mais resiliente a mudanças.
 
 ## Diagrama Refatorado
-
-### As aplicações GRASP podem ser melhor ilustradas se observadas ao lado de um diagrama de sequência que não as possui:
-
-
-![image](https://github.com/user-attachments/assets/1d71aa10-022b-43e8-b7a7-035c0c19629a)
