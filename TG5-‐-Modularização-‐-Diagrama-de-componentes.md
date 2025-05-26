@@ -87,3 +87,18 @@ Base de dados relacional (ou não relacional), onde são armazenadas informaçõ
 - Dados dos modelos 3D (metadados).
 
 - Informações de sessões e tokens.
+
+## Justificativa das Conexões
+
+<!--StartFragment--><html><head></head><body>
+De | Para | Justificativa
+-- | -- | --
+Interface Gráfica | Servidor de API | Camada de apresentação envia requisições REST/HTTP à API.
+Servidor de API | Gerenciador de Modelos 3D | Para delegar operações sobre modelos como criação, edição e leitura.
+Gerenciador de Modelos 3D | Serviço de Armazenamento | Para armazenar arquivos de projetos tridimensionais.
+Servidor de API | Gerenciador de Usuários | Para operações de cadastro, edição e recuperação de perfis.
+Servidor de API | Autenticador | Para validar login e proteger acessos.
+Autenticador | SGBD | Para verificar credenciais armazenadas e tokens.
+Servidor de API | SGBD | Para operações que envolvem persistência de dados.
+
+</body></html><!--EndFragment-->
