@@ -6,7 +6,7 @@ A estrutura está organizada da seguinte forma:
 
 ## 1. Apresentação
 
-Responsável pela interação com o usuário. Contém a Interface de Usuário, que representa todos os elementos gráficos e pontos de entrada da aplicação (como uma interface web ou API REST).
+Responsável pela interação com o usuário. Contém a Interface de Usuário, que representa todos os elementos gráficos e pontos de entrada da aplicação.
 
 ## 2. Aplicação (Camada de Casos de Uso)
 
@@ -32,4 +32,4 @@ Contém o módulo SGBD, responsável por fornecer persistência dos dados. Ele �
 
 ## Diagrama de Pacotes
 
-image.png
+![image](https://github.com/user-attachments/assets/1aa97f82-6997-43b8-b43f-e623f2ff8945)
