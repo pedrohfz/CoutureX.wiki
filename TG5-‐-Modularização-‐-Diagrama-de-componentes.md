@@ -6,7 +6,7 @@ Este diagrama de componentes apresenta uma visão de alto nível da arquitetura 
 
 A separação por componentes favorece modularidade, manutenção facilitada, escalabilidade e teste isolado das partes do sistema.
 
-![image](https://github.com/user-attachments/assets/fac81451-7b66-4660-b43a-3864065da35b)
+![image](https://github.com/user-attachments/assets/48dc7ec8-6ba0-49de-b3c0-7b1c7f3a610f)
 
 ## Descrição dos Componentes
 
@@ -93,12 +93,12 @@ Base de dados relacional (ou não relacional), onde são armazenadas informaçõ
 <!--StartFragment--><html><head></head><body>
 De | Para | Justificativa
 -- | -- | --
-Interface Gráfica | Servidor de API | Camada de apresentação envia requisições REST/HTTP à API.
-Servidor de API | Gerenciador de Modelos 3D | Para delegar operações sobre modelos como criação, edição e leitura.
-Gerenciador de Modelos 3D | Serviço de Armazenamento | Para armazenar arquivos de projetos tridimensionais.
-Servidor de API | Gerenciador de Usuários | Para operações de cadastro, edição e recuperação de perfis.
-Servidor de API | Autenticador | Para validar login e proteger acessos.
-Autenticador | SGBD | Para verificar credenciais armazenadas e tokens.
-Servidor de API | SGBD | Para operações que envolvem persistência de dados.
+InterfaceGráfica | ServidorAPI | UI envia requisições à API REST.
+ServidorAPI | GerenciadorModelos3D | Delegação de operações sobre modelos.
+GerenciadorModelos3D | ServicoArmazenamentoArquivos | Para salvar e carregar arquivos 3D.
+ServidorAPI | GerenciadorUsuarios | Para cadastro, edição e consulta de perfis.
+ServidorAPI | Autenticador | Para validação de login e segurança.
+Autenticador | SGBD | Para verificar credenciais e tokens.
+ServidorAPI | SGBD | Para operações de leitura/gravação de dados.
 
 </body></html><!--EndFragment-->
