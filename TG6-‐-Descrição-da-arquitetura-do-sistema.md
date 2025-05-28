@@ -18,11 +18,7 @@ Contém os coordenadores de regras de negócio, que orquestram as ações do sis
 
 - GerenciadorModelos3D: lida com operações de criação, modificação e visualização de modelos 3D.
 
-## 3. Domínio
-
-Agrupa as entidades do sistema e suas regras de negócio mais centrais. Essas entidades não conhecem nenhuma outra camada da arquitetura, garantindo independência total.
-
-## 4. Infraestrutura
+## 3. Infraestrutura
 
 Responsável pelas implementações técnicas e operacionais que dão suporte à aplicação. Inclui:
 
@@ -30,7 +26,7 @@ Responsável pelas implementações técnicas e operacionais que dão suporte à
 
 - ServiçoArmazenamentoArquivos: gerencia o armazenamento físico de arquivos utilizados pelo sistema.
 
-## 5. Banco de Dados
+## 4. Banco de Dados
 
 Contém o módulo SGBD, responsável por fornecer persistência dos dados. Ele é acessado indiretamente através de repositórios definidos nas camadas superiores, garantindo a separação de preocupações.
 
