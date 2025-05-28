@@ -14,7 +14,7 @@ Este diagrama de sequência representa o fluxo do caso de uso principal do siste
 
 - Projeto – Entidade de domínio responsável pelos dados e operações do projeto.
 
-![image](https://github.com/user-attachments/assets/91935cba-12bb-493d-8897-9b2ca9e29671)
+![image](https://github.com/user-attachments/assets/f7e5e30e-22d2-4d00-b944-4f7b152f9b9b)
 
 ## Aplicação dos Padrões GRASP
 
